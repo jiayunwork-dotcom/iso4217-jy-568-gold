@@ -1,0 +1,12 @@
+$ iso4217 valid USD
+true
+$ iso4217 minor JPY
+0
+$ iso4217 fmt 12345 USD
+123.45 USD
+$ iso4217 float 123.45 USD
+12345
+$ iso4217 add 100 USD 250 USD
+3.50 USD
+$ iso4217 sub 500 USD 200 USD
+3.00 USD
